@@ -45,14 +45,19 @@ nav a:hover {
   text-decoration: underline;
 }
 
-main{
+.sections{
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
 }
 /* Sections */
+main{
+  display: flex;
+  flex-direction: column;
+}
+
 .section {
-  padding: 40px 0;
+  padding: 50px 0;
   display: flex;
   flex-direction: column;
   max-width: 500px;
@@ -75,7 +80,9 @@ main{
 .section:nth-child(even) {
   background: #f4f4f4;
 }
-
+.service:nth-child(even){
+  background: #f4f4f4;
+}
 .content{
   display: flex;
   flex-direction: column;
@@ -89,10 +96,37 @@ main{
   justify-content: center;
 }
 
+.ourServices{
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.services{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.service{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 50px;
+  max-width: 500px;
+}
+
 .bottom{
   display: flex;
   justify-content: flex-end;
 }
+
+.serviceLogo{
+  width: 50px;
+}
+
 /* Footer */
 footer {
   background: #333;
